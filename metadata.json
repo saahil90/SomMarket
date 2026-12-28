@@ -1,0 +1,6 @@
+{
+  "name": "SomMarket",
+  "description": "Modern online shopping marketplace with curated electronics, fashion, watches, fragrance, and home essentials, complete with customer accounts, order tracking, and an integrated admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
